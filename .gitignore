@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+
+# Secrets & local kctl / Kaggle state (NEVER commit!)
+.kctl/
+*.db
+*.sqlite
+*.sqlite3
+kaggle.json
+*kaggle*.json
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

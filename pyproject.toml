@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kctl"
+version = "0.1.0"
+description = "Ultra-lightweight local multi-account Kaggle CLI control center for AI agents and scripts"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "kaggle>=1.6.0",
+]
+
+[project.scripts]
+kctl = "kctl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
